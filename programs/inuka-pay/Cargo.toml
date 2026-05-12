@@ -1,0 +1,13 @@
+[package]
+name = "inuka-pay"
+version = "0.1.0"
+description = "Inuka Pay: Chamas, loans, and fundraising on Solana"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+anchor-lang = "0.30.1"
+anchor-spl = { version = "0.30.1", features = ["token"] }
+solana-program = "1.18.26"

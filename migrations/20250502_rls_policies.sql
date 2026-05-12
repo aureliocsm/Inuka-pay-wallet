@@ -1,0 +1,13 @@
+-- Enable RLS on all tables
+ALTER TABLE users ENABLE ROW LEVEL SECURITY;
+ALTER TABLE user_sessions ENABLE ROW LEVEL SECURITY;
+ALTER TABLE user_pins ENABLE ROW LEVEL SECURITY;
+ALTER TABLE chamas ENABLE ROW LEVEL SECURITY;
+ALTER TABLE chama_members ENABLE ROW LEVEL SECURITY;
+ALTER TABLE chama_contributions ENABLE ROW LEVEL SECURITY;
+ALTER TABLE chama_loans ENABLE ROW LEVEL SECURITY;
+ALTER TABLE campaigns ENABLE ROW LEVEL SECURITY;
+ALTER TABLE campaign_donations ENABLE ROW LEVEL SECURITY;
+ALTER TABLE transactions ENABLE ROW LEVEL SECURITY;
+
+-- Supabase service role bypasses RLS; no additional policies needed for backend functions.

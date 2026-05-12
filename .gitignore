@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Anchor build artifacts
+target/
+.keypairs/
+
+# Env
+.env
+*.pem
+
+# IDE
+.vscode/
+.idea/
